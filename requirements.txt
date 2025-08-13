@@ -1,0 +1,3 @@
+# Core dependencies
+requests>=2.31.0   # Only needed if using --hibp for Have I Been Pwned check
+zxcvbn>=4.4.28
